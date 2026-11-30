@@ -40,3 +40,18 @@ Report bugs at [github.com/camilocbarrera/md-to-pdf](https://github.com/camilocb
 - Monaco Editor
 - React Markdown
 - html2pdf.js 
+
+<!-- more-from-cristian-correa -->
+## More from Cristian Correa
+
+- [Croma](https://usecroma.com): Government data API for Claude, ChatGPT and REST
+- [DAG Sketch](https://www.dag-sketch.com): Design Apache Airflow DAGs from YAML
+- [Trii CLI](https://github.com/camilocbarrera/trii-cli): Manage a Trii investment account from the terminal or as an MCP server
+- [Croma Agent](https://github.com/camilocbarrera/croma-claude): Spanish legal chat that queries Colombian court records
+- [Qwen Multiple Angles](https://qwen-angles.vercel.app): 3D camera control for AI image generation
+- [molt](https://github.com/camilocbarrera/skill-molt): Audit a Mac for compromise, then shed what is dead on it
+- [Not Grammarly](https://www.not-grammarly.com): A poor man's Grammarly
+- [hackathon.lat](https://www.hackathon.lat): Hackathons in Latin America
+
+Built by [Cristian Correa](https://cris.fast).
+<!-- /more-from-cristian-correa -->
